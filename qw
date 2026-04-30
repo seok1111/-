@@ -1,0 +1,36 @@
+.home-container {
+    height: 100vh;
+    background: url('https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=2000') no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.main-overlay {
+    text-align: center;
+    background: rgba(0,0,0,0.2); /* 텍스트 가독성을 위한 살짝의 어둠 */
+    padding: 40px;
+}
+
+h1 {
+    font-size: 3rem;
+    letter-spacing: 15px;
+    margin-bottom: 30px;
+    font-weight: 200;
+}
+
+.enter-btn {
+    background: none;
+    border: 1px solid #fff;
+    color: #fff;
+    padding: 15px 40px;
+    letter-spacing: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.enter-btn:hover {
+    background: #fff;
+    color: #000;
+}
